@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #1e293b;
+  background-image: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: rgba(255, 255, 255, 0.97);
+  min-height: 100vh;
+  box-shadow: 0 0 30px rgba(0,0,0,0.4);
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  background-color: #0f172a;
+  color: white;
+  padding: 20px 30px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+main {
+  flex: 1;
+  padding: 30px;
+}
+
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.tabla th, .tabla td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.tabla th {
+  background-color: #334155;
+  color: white;
+}
+
+.tabla tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.vacio {
+  text-align: center;
+  color: #888;
+  padding: 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 5px;
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+  margin-right: 5px;
+}
+
+.btn-agregar {
+  background-color: #16a34a;
+  margin-bottom: 15px;
+}
+
+.btn-ver {
+  background-color: #2563eb;
+}
+
+.btn-editar {
+  background-color: #ca8a04;
+}
+
+.btn-eliminar {
+  background-color: #dc2626;
+}
+
+.btn-volver {
+  background-color: #64748b;
+  margin-top: 15px;
+}
+
+.acciones {
+  white-space: nowrap;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin-top: 20px;
+}
+
+.formulario label {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.formulario input {
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.formulario button {
+  margin-top: 20px;
+}
+
+.tarjeta-detalle {
+  background-color: #f8fafc;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  max-width: 400px;
+  margin-bottom: 20px;
+}
+
+.footer {
+  background-color: #0f172a;
+  color: white;
+  padding: 20px 30px;
+  font-size: 13px;
+}
+
+.footer p {
+  margin: 3px 0;
+}

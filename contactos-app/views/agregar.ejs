@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Agregar Contacto</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>➕ Agregar nuevo contacto</h1>
+    </header>
+
+    <main>
+      <form action="/contactos" method="POST" class="formulario">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="telefono">Teléfono:</label>
+        <input type="text" id="telefono" name="telefono">
+
+        <label for="correo">Correo:</label>
+        <input type="email" id="correo" name="correo">
+
+        <button type="submit" class="btn btn-agregar">Guardar contacto</button>
+      </form>
+
+      <a href="/" class="btn btn-volver">← Volver a la lista</a>
+    </main>
+
+    <footer class="footer">
+      <p>Conceptualización de Servicios en la Nube</p>
+      <p>Aldebaran Reyes Ortiz</p>
+      <p>Código: 226363691</p>
+      <p>Correo: aldebaran.reyes6369@alumnos.udg.mx</p>
+    </footer>
+  </div>
+</body>
+</html>

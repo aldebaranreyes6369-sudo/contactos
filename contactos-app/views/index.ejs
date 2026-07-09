@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Gestor de Contactos</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>📇 Gestor de Contactos</h1>
+    </header>
+
+    <main>
+      <a href="/agregar" class="btn btn-agregar">+ Agregar nuevo contacto</a>
+
+      <table class="tabla">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Teléfono</th>
+            <th>Correo</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% contactos.forEach(function(contacto) { %>
+          <tr>
+            <td><%= contacto.id %></td>
+            <td><%= contacto.nombre %></td>
+            <td><%= contacto.telefono %></td>
+            <td><%= contacto.correo %></td>
+            <td class="acciones">
+              <a href="/contactos/<%= contacto.id %>" class="btn btn-ver">Ver</a>
+              <a href="/contactos/<%= contacto.id %>/editar" class="btn btn-editar">Editar</a>
+              <form action="/contactos/<%= contacto.id %>/eliminar" method="POST" style="display:inline;">
+                <button type="submit" class="btn btn-eliminar" onclick="return confirm('¿Seguro que deseas eliminar este contacto?');">Eliminar</button>
+              </form>
+            </td>
+          </tr>
+          <% }); %>
+          <% if (contactos.length === 0) { %>
+          <tr>
+            <td colspan="5" class="vacio">No hay contactos registrados todavía.</td>
+          </tr>
+          <% } %>
+        </tbody>
+      </table>
+    </main>
+
+    <footer class="footer">
+      <p>Conceptualización de Servicios en la Nube</p>
+      <p>Aldebaran Reyes Ortiz</p>
+      <p>Código: 226363691 </p>
+      <p>Correo: aldebaran.reyes6369@alumnos.udg.mx </p>
+    </footer>
+  </div>
+</body>
+</html>

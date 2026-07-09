@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Detalle del Contacto</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>👤 Detalle del contacto</h1>
+    </header>
+
+    <main>
+      <div class="tarjeta-detalle">
+        <p><strong>ID:</strong> <%= contacto.id %></p>
+        <p><strong>Nombre:</strong> <%= contacto.nombre %></p>
+        <p><strong>Teléfono:</strong> <%= contacto.telefono %></p>
+        <p><strong>Correo:</strong> <%= contacto.correo %></p>
+      </div>
+
+      <a href="/contactos/<%= contacto.id %>/editar" class="btn btn-editar">Editar</a>
+      <a href="/" class="btn btn-volver">← Volver a la lista</a>
+    </main>
+
+    <footer class="footer">
+      <p>Conceptualización de Servicios en la Nube</p>
+      <p>Nombre completo del estudiante</p>
+      <p>Código: 000000000</p>
+      <p>Correo: estudiante@correo.com</p>
+    </footer>
+  </div>
+</body>
+</html>
